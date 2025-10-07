@@ -3,3 +3,4 @@
 - [x] move the save box
 - [x] fix a typo
 - [x] swap two questions
+- [x] shorten an answer
