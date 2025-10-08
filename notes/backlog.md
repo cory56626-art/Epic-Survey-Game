@@ -5,3 +5,4 @@
 - [x] swap two questions
 - [x] shorten an answer
 - [x] soften the colours
+- [x] shorten an answer
