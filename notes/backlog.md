@@ -6,3 +6,4 @@
 - [x] shorten an answer
 - [x] soften the colours
 - [x] shorten an answer
+- [x] review wording
