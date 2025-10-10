@@ -7,3 +7,4 @@
 - [x] soften the colours
 - [x] shorten an answer
 - [x] review wording
+- [x] move the save box
