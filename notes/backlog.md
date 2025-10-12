@@ -9,3 +9,4 @@
 - [x] review wording
 - [x] move the save box
 - [x] swap two questions
+- [x] review wording
