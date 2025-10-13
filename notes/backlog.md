@@ -10,3 +10,4 @@
 - [x] move the save box
 - [x] swap two questions
 - [x] review wording
+- [x] fix a typo
