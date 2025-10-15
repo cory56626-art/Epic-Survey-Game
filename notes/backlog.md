@@ -13,3 +13,4 @@
 - [x] fix a typo
 - [x] fix a typo
 - [x] swap two questions
+- [x] fix progress bar
