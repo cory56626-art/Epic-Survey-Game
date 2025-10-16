@@ -4,3 +4,4 @@
 - docs: touch readme
 - chore: update changelog
 - chore: format files
+- chore: bump version
