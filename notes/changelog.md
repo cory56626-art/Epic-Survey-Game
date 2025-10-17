@@ -5,3 +5,4 @@
 - chore: update changelog
 - chore: format files
 - chore: bump version
+- chore: bump version
