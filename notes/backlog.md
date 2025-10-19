@@ -17,3 +17,4 @@
 - [x] adjust spacing
 - [x] adjust spacing
 - [x] fix a typo
+- [x] review wording
