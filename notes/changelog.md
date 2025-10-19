@@ -6,3 +6,4 @@
 - chore: format files
 - chore: bump version
 - chore: bump version
+- ci: rebuild
