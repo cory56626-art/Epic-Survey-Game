@@ -16,3 +16,4 @@
 - [x] fix progress bar
 - [x] adjust spacing
 - [x] adjust spacing
+- [x] fix a typo
