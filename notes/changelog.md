@@ -7,3 +7,4 @@
 - chore: bump version
 - chore: bump version
 - ci: rebuild
+- chore: bump version
