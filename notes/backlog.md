@@ -19,3 +19,4 @@
 - [x] fix a typo
 - [x] review wording
 - [x] swap two questions
+- [x] fix a typo
