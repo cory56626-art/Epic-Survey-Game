@@ -27,3 +27,4 @@
 - [x] rebalance the moths
 - [x] reword a question
 - [x] adjust spacing
+- [x] tune trait weights
