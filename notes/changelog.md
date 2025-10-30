@@ -11,3 +11,4 @@
 - chore: bump version
 - docs: touch readme
 - docs: touch readme
+- ci: rebuild
