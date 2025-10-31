@@ -28,3 +28,4 @@
 - [x] reword a question
 - [x] adjust spacing
 - [x] tune trait weights
+- [x] adjust spacing
