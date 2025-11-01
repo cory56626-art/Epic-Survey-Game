@@ -29,3 +29,4 @@
 - [x] adjust spacing
 - [x] tune trait weights
 - [x] adjust spacing
+- [x] darken the cards
