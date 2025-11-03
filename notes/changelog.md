@@ -12,3 +12,4 @@
 - docs: touch readme
 - docs: touch readme
 - ci: rebuild
+- ci: rebuild
