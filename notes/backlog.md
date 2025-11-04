@@ -32,3 +32,4 @@
 - [x] darken the cards
 - [x] darken the cards
 - [x] rename a trait
+- [x] fix a typo
